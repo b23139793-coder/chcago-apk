@@ -1,0 +1,8 @@
+{
+  "appId": "com.chicago.game",
+  "appName": "CHICAGO",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
