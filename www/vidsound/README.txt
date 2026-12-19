@@ -1,0 +1,1 @@
+Taruh video lobby bernama vidlob.mp4 di folder ini. Sound bisa ditambahkan nanti.

@@ -1,0 +1,1 @@
+Taruh logo/icon game bernama ic.png di folder ini.
